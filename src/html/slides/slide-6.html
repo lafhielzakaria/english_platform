@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/slides-common.css">
+    <script>tailwind.config = { darkMode: 'class' }; if(parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark');</script>
+</head>
+<body class="h-full bg-slate-50 dark:bg-slate-900 flex items-center justify-center p-8" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    <div class="max-w-4xl w-full">
+        <div class="text-center mb-8">
+            <span class="inline-block px-4 py-2 bg-indigo-50 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 rounded-full text-xs font-black uppercase mb-4">Practice</span>
+            <h2 class="text-4xl font-black mb-4 dark:text-white">Click to Practice Pronunciation</h2>
+            <p class="text-slate-600 dark:text-slate-300">Click any phrase to hear it spoken</p>
+        </div>
+        <div class="grid grid-cols-2 gap-6">
+            <button data-text="Insert your card" class="speak-btn p-8 bg-gradient-to-br from-indigo-500 to-indigo-600 hover:from-indigo-600 hover:to-indigo-700 text-white rounded-2xl text-left shadow-xl hover:shadow-2xl transition transform hover:scale-105">
+                <div class="text-4xl mb-3">🔊</div>
+                <p class="text-xl font-bold">Insert your card</p>
+            </button>
+            <button data-text="Here is your receipt" class="speak-btn p-8 bg-gradient-to-br from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white rounded-2xl text-left shadow-xl hover:shadow-2xl transition transform hover:scale-105">
+                <div class="text-4xl mb-3">🔊</div>
+                <p class="text-xl font-bold">Here's your receipt</p>
+            </button>
+            <button data-text="Enter your PIN number" class="speak-btn p-8 bg-gradient-to-br from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-white rounded-2xl text-left shadow-xl hover:shadow-2xl transition transform hover:scale-105">
+                <div class="text-4xl mb-3">🔊</div>
+                <p class="text-xl font-bold">Enter your PIN</p>
+            </button>
+            <button data-text="Check your balance" class="speak-btn p-8 bg-gradient-to-br from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white rounded-2xl text-left shadow-xl hover:shadow-2xl transition transform hover:scale-105">
+                <div class="text-4xl mb-3">🔊</div>
+                <p class="text-xl font-bold">Check your balance</p>
+            </button>
+        </div>
+    </div>
+    <script src="../../js/slide-6.js"></script>
+</body>
+</html>

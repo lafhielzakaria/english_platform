@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/slides-common.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>tailwind.config = { darkMode: 'class' }; if(parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark');</script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    <div class="flex items-center justify-center min-h-screen p-8">
+        <div class="max-w-4xl w-full text-center">
+            <span class="inline-block px-4 py-2 bg-indigo-50 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 rounded-full text-xs font-black uppercase mb-6 opacity-0" id="badge">Unit 01 - Paying Bills</span>
+            <h1 class="text-5xl font-black mb-6 opacity-0 dark:text-white" id="title">Cut your coat according to your cloth</h1>
+            <p class="text-xl text-slate-600 dark:text-slate-300 mb-8 opacity-0" id="subtitle">This idiom means: Live within your means - don't spend more than you earn.</p>
+            <button id="discuss-btn" class="px-8 py-4 bg-indigo-600 text-white rounded-xl font-bold hover:bg-indigo-700 opacity-0">💬 Discuss: Do you agree?</button>
+            <div id="discussion" class="hidden mt-6 p-6 bg-indigo-50 dark:bg-indigo-900 rounded-xl text-left">
+                <p class="font-bold mb-2 dark:text-white">Discussion Question:</p>
+                <p class="dark:text-slate-300">How do you manage your monthly expenses? Share your thoughts with the class.</p>
+            </div>
+        </div>
+    </div>
+    <script src="../../js/slide-1.js"></script>
+</body>
+</html>
