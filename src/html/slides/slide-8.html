@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/slides-common.css">
+    <script>tailwind.config = { darkMode: 'class' }; if(parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark');</script>
+</head>
+<body class="h-full bg-slate-50 dark:bg-slate-900 flex items-center justify-center p-8" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    <div class="max-w-3xl w-full">
+        <div class="text-center mb-8">
+            <span class="inline-block px-4 py-2 bg-indigo-50 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 rounded-full text-xs font-black uppercase mb-4">Assessment</span>
+            <h2 class="text-4xl font-black mb-4 dark:text-white">Banking Terms Quiz</h2>
+            <p class="text-slate-600 dark:text-slate-300">Select the correct definition</p>
+        </div>
+        <div class="space-y-6">
+            <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl p-8">
+                <p class="font-bold text-2xl mb-6 dark:text-white">Balance</p>
+                <div class="flex gap-4">
+                    <button data-correct="true" class="term-btn flex-1 px-6 py-4 bg-slate-100 dark:bg-slate-700 rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 font-bold transition dark:text-white">Money in account</button>
+                    <button data-correct="false" class="term-btn flex-1 px-6 py-4 bg-slate-100 dark:bg-slate-700 rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 font-bold transition dark:text-white">Money owed</button>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl p-8">
+                <p class="font-bold text-2xl mb-6 dark:text-white">Transfer</p>
+                <div class="flex gap-4">
+                    <button data-correct="false" class="term-btn flex-1 px-6 py-4 bg-slate-100 dark:bg-slate-700 rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 font-bold transition dark:text-white">Withdraw cash</button>
+                    <button data-correct="true" class="term-btn flex-1 px-6 py-4 bg-slate-100 dark:bg-slate-700 rounded-xl hover:bg-slate-200 dark:hover:bg-slate-600 font-bold transition dark:text-white">Move money</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../../js/slides-common.js"></script>
+    <script src="../../js/slide-8.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>tailwind.config = { darkMode: 'class' }; if(parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark');</script>
+    <style>
+        .checkbox-wrapper{position:relative;width:24px;height:24px}
+        .checkbox-wrapper input{opacity:0;position:absolute}
+        .custom-checkbox{width:24px;height:24px;border:2px solid #cbd5e1;border-radius:6px;display:flex;align-items:center;justify-content:center;transition:all .3s}
+        .dark .custom-checkbox{border-color:#475569}
+        .checkbox-wrapper input:checked + .custom-checkbox{background:#10b981;border-color:#10b981}
+        .checkmark{opacity:0;transform:scale(0) rotate(-45deg);transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55)}
+        .checkbox-wrapper input:checked + .custom-checkbox .checkmark{opacity:1;transform:scale(1) rotate(0deg)}
+    </style>
+</head>
+<body class="h-full bg-slate-50 dark:bg-slate-900 flex items-center justify-center p-8" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    <div class="max-w-3xl w-full">
+        <h2 class="text-3xl font-black mb-6 dark:text-white">Revision: Apartment Living Facts</h2>
+        <p class="text-slate-600 dark:text-slate-300 mb-6">Check the boxes for TRUE statements:</p>
+        <div class="space-y-4">
+            <label class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl cursor-pointer hover:shadow-lg transition">
+                <div class="checkbox-wrapper">
+                    <input type="checkbox">
+                    <div class="custom-checkbox">
+                        <svg class="checkmark w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                </div>
+                <span class="font-bold dark:text-white">You need to pay utility bills separately from rent</span>
+            </label>
+            <label class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl cursor-pointer hover:shadow-lg transition">
+                <div class="checkbox-wrapper">
+                    <input type="checkbox">
+                    <div class="custom-checkbox">
+                        <svg class="checkmark w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                </div>
+                <span class="font-bold dark:text-white">Water bills are usually paid monthly</span>
+            </label>
+            <label class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl cursor-pointer hover:shadow-lg transition">
+                <div class="checkbox-wrapper">
+                    <input type="checkbox">
+                    <div class="custom-checkbox">
+                        <svg class="checkmark w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                </div>
+                <span class="font-bold dark:text-white">You can pay bills at the bank or online</span>
+            </label>
+        </div>
+    </div>
+</body>
+</html>

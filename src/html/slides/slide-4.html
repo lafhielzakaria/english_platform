@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/slides-common.css">
+    <script>tailwind.config = { darkMode: 'class' }; if(parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark');</script>
+</head>
+<body class="h-full bg-slate-50 dark:bg-slate-900 flex items-center justify-center p-8" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    <div class="max-w-4xl w-full">
+        <div class="text-center mb-8">
+            <span class="inline-block px-4 py-2 bg-indigo-50 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 rounded-full text-xs font-black uppercase mb-4">Video Lesson</span>
+            <h2 class="text-4xl font-black mb-4 dark:text-white">Paying a Bill at the Bank</h2>
+        </div>
+        <div class="bg-slate-800 dark:bg-slate-700 aspect-video rounded-2xl flex items-center justify-center mb-8 shadow-2xl">
+            <button id="play-btn" class="w-16 h-16 md:w-auto md:h-auto md:px-12 md:py-6 bg-white text-slate-900 rounded-full md:rounded-2xl font-bold text-xl hover:bg-slate-100 transition shadow-lg hover:shadow-xl transform hover:scale-105 flex items-center justify-center">
+                <svg class="w-8 h-8 md:hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span class="hidden md:inline">▶ Play Video</span>
+            </button>
+        </div>
+        <div id="quiz" class="hidden bg-white dark:bg-slate-800 rounded-2xl shadow-xl p-8">
+            <h3 class="text-2xl font-bold mb-6 dark:text-white">Comprehension Quiz</h3>
+            <div class="space-y-4">
+                <p class="font-bold text-lg mb-4 dark:text-white">What did the customer pay at the bank?</p>
+                <label class="flex items-center gap-4 p-4 bg-slate-50 dark:bg-slate-700 rounded-xl cursor-pointer hover:bg-indigo-50 dark:hover:bg-indigo-900 transition">
+                    <input type="radio" name="q1" value="a" class="w-5 h-5">
+                    <span class="font-medium dark:text-white">A water bill</span>
+                </label>
+                <label class="flex items-center gap-4 p-4 bg-slate-50 dark:bg-slate-700 rounded-xl cursor-pointer hover:bg-indigo-50 dark:hover:bg-indigo-900 transition">
+                    <input type="radio" name="q1" value="b" class="w-5 h-5">
+                    <span class="font-medium dark:text-white">An electricity bill</span>
+                </label>
+            </div>
+            <button id="submit-quiz-btn" class="mt-6 w-full px-6 py-4 bg-indigo-600 text-white rounded-xl font-bold hover:bg-indigo-700 transition">Submit Answer</button>
+        </div>
+    </div>
+    <script src="../../js/slides-common.js"></script>
+    <script src="../../js/slide-4.js"></script>
+</body>
+</html>
