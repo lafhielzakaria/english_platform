@@ -2,21 +2,19 @@
 const theme = localStorage.getItem('theme') || 'light';
 if (theme === 'dark') document.documentElement.classList.add('dark');
 
-// Quiz completion tracking
+
 const quizCompleted = {
     slide4: false,
     slide7: false,
     slide8: false
 };
 
-// Listen for quiz completion messages from iframes
 window.addEventListener('message', (event) => {
     if (event.data && event.data.type === 'quizCompleted') {
         quizCompleted[event.data.slide] = true;
     }
 });
 
-// Slide data
 const slides = [
     { title: 'Idiom Introduction', src: 'slides/slide-1.html', cue: ['Introduce the idiom and its meaning', 'Ask students about their spending habits', 'Facilitate group discussion'] },
     { title: 'Revision Dashboard', src: 'slides/slide-2.html', cue: ['Review apartment living concepts', 'Have students check correct statements', 'Discuss each answer as a class'] },
@@ -33,7 +31,6 @@ let currentSlide = 0, zoom = 1.0;
 const wrapper = document.getElementById('slides-wrapper');
 const sidebar = document.getElementById('sidebar-list');
 
-// Initialize slides
 slides.forEach((slide, i) => {
     const div = document.createElement('div');
     div.className = 'slide';
@@ -151,7 +148,6 @@ window.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') prevSlide();
 });
 
-// Event listeners
 document.getElementById('menu-btn').addEventListener('click', toggleMenu);
 document.getElementById('close-menu-btn').addEventListener('click', toggleMenu);
 document.getElementById('overlay').addEventListener('click', toggleMenu);
